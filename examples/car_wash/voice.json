@@ -1,0 +1,68 @@
+[
+{
+"id": "hook",
+"text": "One of these two cards, is a trick.",
+"t0": 0.05,
+"t1": 1.732
+},
+{
+"id": "give",
+"text": "A car wash handed out three hundred loyalty cards.",
+"t0": 2.012,
+"t1": 4.893
+},
+{
+"id": "eight",
+"text": "Half of them said, buy eight washes, get one free.",
+"t0": 5.113,
+"t1": 7.708
+},
+{
+"id": "ten",
+"text": "The other half said ten. But two stamps were already there.",
+"t0": 7.928,
+"t1": 10.897
+},
+{
+"id": "same",
+"text": "Look closely. It's the same deal. Eight washes.",
+"t0": 11.197,
+"t1": 13.734
+},
+{
+"id": "right",
+"text": "So it shouldn't matter. Right?",
+"t0": 13.934,
+"t1": 15.154
+},
+{
+"id": "nine",
+"text": "Nine months later. The plain card? Nineteen percent finished.",
+"t0": 15.604,
+"t1": 18.832
+},
+{
+"id": "four",
+"text": "The head start card? Thirty four.",
+"t0": 19.082,
+"t1": 20.692
+},
+{
+"id": "why",
+"text": "Nobody got a better deal. It just felt like they had already started.",
+"t0": 21.142,
+"t1": 24.843
+},
+{
+"id": "fin",
+"text": "And once you've started, you want to finish.",
+"t0": 25.043,
+"t1": 26.936
+},
+{
+"id": "end",
+"text": "So when someone hands you two free stamps, look closer.",
+"t0": 27.236,
+"t1": 29.949
+}
+]

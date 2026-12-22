@@ -1,0 +1,8 @@
+videos/
+tts/m.onnx
+tts/q8/
+tts/package/
+tts/*.tgz
+engine/node_modules/
+engine/package-lock.json
+__pycache__/
