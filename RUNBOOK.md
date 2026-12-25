@@ -1,5 +1,19 @@
 # Viral Shorts_rcm: how to make one Short
-Channel: Viral Shorts_rcm (@Viral_Shorts_rcm). English, viewers mostly in the United States. 30 to 45 seconds, 1080x1920, 30 fps.
+Channel: Viral Shorts_rcm (@Viral_Shorts_rcm). English, viewers mostly in the United States. 30 to 40 seconds, 1080x1920, 30 fps.
+
+## Growth rules (owner's request, 25 December 2026: apply to every new video, from Nullshift on)
+They come from the channel's first 5 days: 18 of 29 videos stopped between 800 and 1,380 views, about 44% of views passed the first seconds (22 December), and two videos with enough data held viewers for 39% and 48% of their length. If newer results disagree with a rule, tell the owner and propose a change.
+1. **First 2 seconds.** Frame 0 is the most shocking image of the story, already moving. The first spoken line is 12 words or fewer. No title card, logo, greeting or "last time" recap at the start.
+2. **Length: 30 to 40 seconds.** Cut every line that does not raise a question or answer one. New picture every 2 to 3 seconds, and a new turn in the story about every 8 seconds.
+3. **Ending.** Stop on an unanswered question or a reversal, mid-motion. No long end card: the words "Episode 2" stay 1 second at most, over the picture. Never promise a day for the next episode ("tomorrow") unless its date is fixed.
+4. **Series.** Each episode makes sense alone, with its own setting, problem and outcome. Never the same situation with the same result twice: YouTube does not pay for templated or repetitive videos. Same faces, voices and colours for the characters in every episode.
+5. **Title.** Under 60 characters, the shock first, "(Nullshift Ep. 1)" last. No hashtags in the title: put 3 in the description.
+6. **Reason to subscribe.** Description: 2 sentences, one easy question to answer in the comments, and the series name. Give the owner the same question to pin as a comment.
+7. **Rhythm.** One Short a day. Never two episodes of a series on the same day.
+8. **Focus.** Original anime series are the main theme until 25 January 2027. Exception: the scheduled task's true-story Shorts, until the owner changes that task.
+9. **Long version.** When a series is finished, propose one 6 to 10 minute episode with new scenes and links between the parts, not the Shorts glued together. Watch time in the Shorts feed does not count towards the watch hours YouTube asks for.
+10. **Fiction**: category 24, and "An original fictional story" in the description. The source checks below are for true stories only.
+Targets: average watched 60% or more, one Short above 5,000 views, 100 subscribers. They are goals, never promises.
 
 ## Steps
 1. `./setup.sh` (needs npm and pip). 
@@ -23,7 +37,7 @@ If a check still fails after two repairs: do NOT publish. Send the file and say 
 
 ## Upload
 - `./share_video.sh <file> <clone>` prints a public link. It overwrites the branch temp-video-upload only.
-- youtube_upload_video: privacy private, publish_at = the slot, made_for_kids false, category 22, tags, title under 70 characters, description = 2 or 3 true sentences + 3 to 5 hashtags.
+- youtube_upload_video: privacy private, publish_at = the slot, made_for_kids false, category 22 (24 for fiction), tags, title under 60 characters, description = 2 or 3 true sentences + 3 to 5 hashtags.
 - Read the video back and confirm title, length and privacy. Then run `./clear_share.sh <clone>`.
 - Free Windsor trial: 1 upload per day (reset at midnight Pacific). If the limit or a payment blocks the upload, do not work around it: send the file with its title and description.
 - Add the video to ledger.json and push to the branch shorts-kit only.
