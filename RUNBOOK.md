@@ -3,8 +3,8 @@ Channel: Viral Shorts_rcm (@Viral_Shorts_rcm). English, viewers mostly in the Un
 
 ## Growth rules (owner's request, 25 December 2026: apply to every new video, from Nullshift on)
 They come from the channel's first 5 days: 18 of 29 videos stopped between 800 and 1,380 views, about 44% of views passed the first seconds (22 December), and two videos with enough data held viewers for 39% and 48% of their length. If newer results disagree with a rule, tell the owner and propose a change.
-1. **First 2 seconds.** Frame 0 is the most shocking image of the story, already moving. The first spoken line is 12 words or fewer. No title card, logo, greeting or "last time" recap at the start.
-2. **Length: 30 to 40 seconds.** Cut every line that does not raise a question or answer one. New picture every 2 to 3 seconds, and a new turn in the story about every 8 seconds.
+1. **Opening, then the shock.** Every video starts with the channel opening (owner's request, 25 December 2026): `opening/add_opening.sh <finished.mp4> <result.mp4>`, run last, after build.sh. It adds 1.3 s and never gets longer. Right behind it, the first image of the story is the most shocking one, already moving, and the first spoken line is 12 words or fewer. No other title card, greeting or "last time" recap. Look at the join before upload.
+2. **Length: 30 to 40 seconds, plus the opening.** Cut every line that does not raise a question or answer one. New picture every 2 to 3 seconds, and a new turn in the story about every 8 seconds.
 3. **Ending.** Stop on an unanswered question or a reversal, mid-motion. No long end card: the words "Episode 2" stay 1 second at most, over the picture. Never promise a day for the next episode ("tomorrow") unless its date is fixed.
 4. **Series.** Each episode makes sense alone, with its own setting, problem and outcome. Never the same situation with the same result twice: YouTube does not pay for templated or repetitive videos. Same faces, voices and colours for the characters in every episode.
 5. **Title.** Under 60 characters, the shock first, "(Nullshift Ep. 1)" last. No hashtags in the title: put 3 in the description.
@@ -26,7 +26,7 @@ Targets: average watched 60% or more, one Short above 5,000 views, 100 subscribe
 7. **Sound**: in `audio/mix.py` rewrite only the SCORE and EFFECTS blocks between the markers. Original music only. The printed voice-minus-rest must be 6 dB or more on every line; final about -14 LUFS, peak about -1.5.
 8. **Captions**: in `caps.py`, under MERGES, turn spoken numbers into figures.
 9. **Look**: `node host.mjs still 0,30,60,... st/a_` and `python3 sheet.py s.jpg 6 320 st/a_*.jpg`, then look at the sheet. Fix cropped words, covered faces, broken drawings.
-10. `./build.sh "$PWD/videos/<name>" Name.mp4`. 
+10. `./build.sh "$PWD/videos/<name>" Name.mp4`, then `opening/add_opening.sh` on the result. Upload the version with the opening.
 
 ## Must pass before it goes on YouTube
 - Every number and claim matches a source. Title and description promise only what is shown.
