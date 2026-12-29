@@ -10,7 +10,7 @@ They come from the channel's first 5 days: 18 of 29 videos stopped between 800 a
 5. **Title.** Under 60 characters, the shock first, "(Nullshift Ep. 1)" last. No hashtags in the title: put 3 in the description.
 6. **Reason to subscribe.** Description: 2 sentences, one easy question to answer in the comments, and the series name. Give the owner the same question to pin as a comment.
 7. **Rhythm.** One Short a day. Never two episodes of a series on the same day.
-8. **Focus.** Original anime series are the main theme until 25 January 2027. Exception: the scheduled task's true-story Shorts, until the owner changes that task.
+8. **Focus.** Owner, 29 December 2026: original stories about superpowers, magic wars and mysterious creatures. No true stories. One new episode a day, made and uploaded by the daily task: see `series/beast_war/README.md`.
 9. **Long version.** When a series is finished, propose one 6 to 10 minute episode with new scenes and links between the parts, not the Shorts glued together. Watch time in the Shorts feed does not count towards the watch hours YouTube asks for.
 10. **Fiction**: category 24, and "An original fictional story" in the description. The source checks below are for true stories only.
 Targets: average watched 60% or more, one Short above 5,000 views, 100 subscribers. They are goals, never promises.

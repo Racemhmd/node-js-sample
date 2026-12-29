@@ -1,0 +1,74 @@
+[
+{
+"id": "hook",
+"text": "In the middle of a magic war, the battlefield opened its eye.",
+"t0": 0.05,
+"t1": 3.194
+},
+{
+"id": "war",
+"text": "For a hundred years, fire mages and ice mages had thrown spells at each other.",
+"t0": 3.494,
+"t1": 7.913
+},
+{
+"id": "down",
+"text": "Nobody asked where all that magic went.",
+"t0": 8.113,
+"t1": 10.075
+},
+{
+"id": "drink",
+"text": "It went down. Into something, that was drinking it.",
+"t0": 10.325,
+"t1": 12.505
+},
+{
+"id": "run",
+"text": "Both armies ran. Only one girl stayed.",
+"t0": 12.805,
+"t1": 15.065
+},
+{
+"id": "nova",
+"text": "Nova could not throw fire, or ice. She could hear what creatures think.",
+"t0": 15.315,
+"t1": 19.131
+},
+{
+"id": "touch",
+"text": "So she touched the monster. And it knew only one word.",
+"t0": 19.381,
+"t1": 22.225
+},
+{
+"id": "mom",
+"text": "Mother.",
+"t0": 22.525,
+"t1": 23.514
+},
+{
+"id": "baby",
+"text": "This mountain of teeth, was a baby. And it was crying for help.",
+"t0": 23.964,
+"t1": 27.224
+},
+{
+"id": "voice",
+"text": "Then Nova heard a second voice. Much older. Much bigger.",
+"t0": 27.524,
+"t1": 30.48
+},
+{
+"id": "above",
+"text": "And it came from above.",
+"t0": 30.68,
+"t1": 31.671
+},
+{
+"id": "moon",
+"text": "The moon, opened its eye.",
+"t0": 32.021,
+"t1": 33.128
+}
+]
