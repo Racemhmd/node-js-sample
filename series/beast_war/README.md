@@ -18,3 +18,5 @@ The Fire Kingdom and the Ice Kingdom have fought for a hundred years. All the ma
 This is a plan, not a script: improve it, keep each episode clear for someone who has seen no other one, and give each its own place, problem, colours and music. When it ends, start a new original series with the same three ingredients and a new world.
 ## Used
 Titles, looks and turns already used on the channel are in `ledger.json`: never repeat them.
+## Opening
+`opening/add_opening.sh in.mp4 out.mp4 beast_war <end of the first scene>`. Ep. 1 went to YouTube with the opening at the start; from Ep. 2 on it comes after the first scene. Compare the share of engaged views between Ep. 1 and the next ones.
