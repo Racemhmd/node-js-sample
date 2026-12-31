@@ -30,5 +30,5 @@ Ep. 1 had 821 views in its first hours; the 28-day list gave no engaged views fo
 Fantasy episodes with a simple physical action in the first line kept more people past the first seconds (Dragon Ninja 1 and 4: about 50%) than abstract ones (Nullshift: about 9 to 16%). Episodes over 60 seconds were mostly watched for 15 to 40% of their length. Keep 33 to 36 seconds and open on something that can be seen.
 
 ## Results read on 31 December 2026
-Ep. 1: 817 views after 2 days. Ep. 2: 861 views in its first 17 hours. Channel median: 1,023 views (41 videos). YouTube gives no engaged views for either yet: compare them in the next run.
+Ep. 1: 817 views after 2 days. Ep. 2: 861 views in its first 17 hours. Channel median: 1,032 views (41 videos). YouTube gives no engaged views for either yet: compare them in the next run.
 Best shares of engaged views on the channel: popcorn 67%, lemon juice 56%, card 55%, Dragon Ninja finale 54%: a concrete thing or action anyone can picture. Lowest: Nullshift 9 to 16%.
