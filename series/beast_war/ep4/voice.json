@@ -1,0 +1,92 @@
+[
+{
+"id": "hook",
+"text": "Someone nailed the moon to the sky. And it hurt.",
+"t0": 0.05,
+"t1": 2.403
+},
+{
+"id": "nova",
+"text": "Nova was trapped inside. And the moon was alive.",
+"t0": 2.803,
+"t1": 5.423
+},
+{
+"id": "heart",
+"text": "The nail went through its heart.",
+"t0": 5.723,
+"t1": 7.007
+},
+{
+"id": "help",
+"text": "Help me.",
+"t0": 7.357,
+"t1": 8.598
+},
+{
+"id": "pull",
+"text": "She pulled. It was taller than a castle.",
+"t0": 9.048,
+"t1": 10.863
+},
+{
+"id": "king",
+"text": "The Ice King put it there. Moon tears are magic.",
+"t0": 11.163,
+"t1": 13.67
+},
+{
+"id": "drink",
+"text": "And he drank every one.",
+"t0": 13.92,
+"t1": 15.065
+},
+{
+"id": "rune",
+"text": "Up top, one boy had one arrow left. Rune never missed.",
+"t0": 15.465,
+"t1": 18.671
+},
+{
+"id": "aim",
+"text": "He aimed at the king. Then he heard Nova, under his feet.",
+"t0": 18.971,
+"t1": 21.575
+},
+{
+"id": "miss",
+"text": "Miss him!",
+"t0": 21.875,
+"t1": 22.507
+},
+{
+"id": "missed",
+"text": "So the boy who never missed, missed.",
+"t0": 22.907,
+"t1": 24.456
+},
+{
+"id": "down",
+"text": "The arrow went down, into the nail.",
+"t0": 24.805,
+"t1": 26.316
+},
+{
+"id": "free",
+"text": "The moon was free. It wanted its baby.",
+"t0": 26.916,
+"t1": 28.844
+},
+{
+"id": "ran",
+"text": "So it ran. Straight down.",
+"t0": 29.144,
+"t1": 30.316
+},
+{
+"id": "catch",
+"text": "And nobody has ever caught a moon.",
+"t0": 30.666,
+"t1": 32.264
+}
+]
